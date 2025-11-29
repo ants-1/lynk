@@ -42,7 +42,7 @@ export default function Navbar() {
         ))}
         <AnimatedLink
           href="/login"
-          className="flex items-center justify-center gap-2 text-white border bg-orange-600 border-orange-600 rounded-full py-2 px-6 text-sm"
+          className="flex items-center justify-center gap-2 text-white border bg-orange-600 border-orange-600 rounded-full py-2 px-6 text-sm hover:bg-orange-500 hover:border-orange-500 duration-300"
         >
           Login
           <ArrowRightCircleIcon className="w-5 h-5" />

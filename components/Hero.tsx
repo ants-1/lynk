@@ -12,7 +12,7 @@ export default function Hero() {
         <p className="text-lg font-medium text-center">Connect instantly. Chat in real time with anyone, anywhere.</p>
         <AnimatedLink
           href={isAuth ? "/chat" : "/login"}
-          className="flex items-center justify-center gap-2 text-white border bg-orange-600 border-orange-600 rounded-full py-2 px-6"
+          className="flex items-center justify-center gap-2 text-white border bg-orange-600 border-orange-600 rounded-full py-2 px-6 hover:bg-orange-500 hover:border-orange-500 duration-300"
         >
           Chat Now
           <MessageCircle className="w-5 h-5" />
