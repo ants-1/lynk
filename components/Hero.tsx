@@ -3,7 +3,7 @@ import AnimatedLink from "./AnimatedLink";
 import AnimatedCard from "./AnimatedCard";
 
 export default function Hero() {
-  const isAuth = false;
+  const isAuth = true;
 
   return (
     <div className="flex flex-col lg:flex-row items-center justify-between min-h-screen px-6 sm:px-10 lg:px-20">

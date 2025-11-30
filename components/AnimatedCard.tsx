@@ -7,7 +7,8 @@ export default function AnimatedCard() {
   return (
     <motion.div
       initial="hidden"
-      animate="visible"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.5 }}
       variants={cardVariants}
       transition={{
         type: "spring",

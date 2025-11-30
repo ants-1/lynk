@@ -1,27 +1,17 @@
-export default function Testimonials() {
-  const testimonials = [
-    {
-      name: "Alice Johnson",
-      role: "Product Manager",
-      message:
-        "This chat app makes connecting with my team effortless. Real-time messaging is fast and reliable!",
-    },
-    {
-      name: "Lee Smith",
-      role: "Designer",
-      message:
-        "I love the simplicity and clean interface. Group chats make collaboration so easy.",
-    },
-    {
-      name: "John Doe",
-      role: "Developer",
-      message:
-        "One-to-one chats are smooth, and the online status feature keeps me updated at all times.",
-    },
-  ]
+"use client"
 
+import { motion } from "framer-motion"
+import { testimonials } from "@/lib/mock-data"
+
+export default function Testimonials() {
   return (
-    <div className="py-20 px-6 sm:px-10 lg:px-20">
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8, ease: "easeInOut" }}
+      viewport={{ once: true, amount: 0.5 }}
+      className="py-20 px-6 sm:px-10 lg:px-20"
+    >
       <h2 className="text-3xl font-bold text-center mb-12">What Our Users Say</h2>
 
       <div className="max-w-4xl mx-auto grid gap-8 sm:grid-cols-3">
@@ -38,6 +28,6 @@ export default function Testimonials() {
           </div>
         ))}
       </div>
-    </div>
+    </motion.div>
   )
 }

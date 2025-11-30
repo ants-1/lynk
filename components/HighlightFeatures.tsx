@@ -1,3 +1,6 @@
+"use client"
+
+import { motion } from "framer-motion";
 import { LinkIcon } from "./LinkIcon"
 import { MessageCircle, Users, User, Activity } from "lucide-react"
 
@@ -10,7 +13,13 @@ export default function HighlightFeatures() {
   ];
 
   return (
-    <div className="flex items-center justify-center pb-20 pt-48 lg:pt-0 px-6 sm:px-10 lg:px-20">
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8, ease: "easeInOut" }}
+      viewport={{ once: true, amount: 0.5 }}
+      className="flex items-center justify-center pb-20 pt-48 lg:pt-0 px-6 sm:px-10 lg:px-20"
+    >
       <div className="max-w-4xl w-full bg-white rounded-xl shadow-md p-8 grid grid-cols-2 sm:grid-cols-4 gap-6">
         {features.map((feature) => (
           <div
@@ -24,6 +33,6 @@ export default function HighlightFeatures() {
           </div>
         ))}
       </div>
-    </div>
+    </motion.div>
   )
 }
