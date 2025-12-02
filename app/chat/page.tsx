@@ -10,7 +10,7 @@ export default function ChatPage() {
   const [selectedChat, setSelectedChat] = useState(null);
 
   return (
-    <div className="flex">
+    <div className="flex ml-20">
       <Sidebar />
       <ChatList
         chats={chatData}

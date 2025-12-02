@@ -36,7 +36,7 @@ export const ChatCard = ({ name, lastMessage, time, onClick }: ChatCardProps) =>
 
 export default function ChatList({ chats, onSelectChat }: ChatProps) {
   return (
-    <div className="w-full max-w-xs lg:max-w-md shadow-md overflow-hidden bg-orange-100">
+    <div className="w-full max-w-xs lg:max-w-md shadow-md overflow-hidden bg-orange-100 min-h-screen">
       <div className="flex justify-between p-5">
         <h2 className="font-bold text-lg text-orange-600">Messages</h2>
       </div>

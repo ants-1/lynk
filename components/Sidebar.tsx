@@ -31,7 +31,7 @@ export default function Sidebar() {
   ];
 
   return (
-    <nav className="flex flex-col items-center w-20 min-h-screen h-full bg-white py-5 px-2 sticky left-0 shadow-md">
+    <nav className="fixed left-0 top-0 flex flex-col items-center w-20 h-screen bg-white py-5 px-2 shadow-md">
       {links.map((link) => (
         <SidebarLink key={link.name} name={link.name} href={link.href} icon={link.icon} />
       ))}
